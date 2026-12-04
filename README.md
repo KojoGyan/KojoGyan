@@ -2,7 +2,7 @@
 
 # Robert Afful
 
-Third-year IT student at KNUST building web and backend projects.
+Software developer and third-year IT student at KNUST, focused on backend engineering and AWS cloud, and exploring DevOps and AI infrastructure.
 
 ## Projects
 
